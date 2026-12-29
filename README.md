@@ -4,7 +4,7 @@
 
 **Build city and industrial digital twins on macOS.** Import Hong Kong streets and buildings from GeoJSON, align them with BIM, and connect equipment data to a 3D dashboard. Start with a drawing or describe a scene to the AI assistant.
 
-[Download for Mac (Apple Silicon)](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-arm64.dmg) · [Release notes and source code](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/tag/v2.0)
+[Download source (ZIP)](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-source.zip) · [Release notes](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/tag/v2.0)
 
 ## Kowloon Bay Digital Twin · V2.0 launch
 
@@ -16,9 +16,9 @@ The video uses 941 road segments and 615 building footprints from [© OpenStreet
 
 ## Get started
 
-Requires macOS 14 or later on Apple Silicon. Node.js and the GitHub Copilot CLI are included.
+Requires macOS 14 or later on Apple Silicon. No prebuilt installer is provided.
 
-1. Open the DMG and drag AIsysTwin to Applications. The app is not notarized by Apple. If macOS blocks it, use **System Settings → Privacy & Security → Open Anyway** only if you trust the source, or build it yourself.
+1. [Build and install from source](#build-from-source), then open AIsysTwin.
 2. Choose English, Simplified Chinese or Traditional Chinese at the top right. The app remembers your choice.
 3. Sign in with a GitHub Copilot account to use the AI assistant. You can open, edit and publish models without signing in.
 4. Drag the [sample plan](examples/site-plan.pdf) into the assistant and ask it to build a plant model from the drawing.

@@ -4,7 +4,7 @@
 
 **在 macOS 上用自然語言建立城市與工業數位孿生。** 匯入香港道路與建築輪廓，對齊 BIM，連結設備資料並發佈互動式三維儀表板。也可以從圖面、照片或文字描述開始建模。
 
-[下載 Mac 安裝套件（Apple 晶片）](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-arm64.dmg) · [版本說明與原始碼](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/tag/v2.0)
+[下載原始碼（ZIP）](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-source.zip) · [版本說明](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/tag/v2.0)
 
 ## V2.0 發佈影片 · 香港九龍灣數位孿生
 
@@ -16,9 +16,9 @@
 
 ## 安裝與快速入門
 
-需要配備 Apple 晶片的 Mac 和 macOS 14 或更新版本。安裝套件已包含 Node.js 和 GitHub Copilot CLI。
+需要配備 Apple 晶片的 Mac 和 macOS 14 或更新版本。
 
-1. 開啟 DMG，將 AIsysTwin 拖入「應用程式」。本程式未經 Apple 公證。如果系統阻擋開啟，請只在信任來源時，前往「系統設定 → 隱私權與安全性」選擇「強制打開」，也可自行建置。
+1. 此版本不提供預先編譯的安裝套件，請依照下方[自行建置](#自行建置)的步驟編譯並安裝。
 2. 在右上角選擇繁體中文、簡體中文或英文。程式會記住上次的選擇。
 3. 使用 AI 助理需要具備 GitHub Copilot 權限的帳號。不登入也能開啟、編輯及發佈模型。
 4. 將[範例平面圖](examples/site-plan.pdf)拖到 AI 助理，輸入「請依照這張圖建立廠區模型」。
