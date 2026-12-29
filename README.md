@@ -8,9 +8,9 @@
 
 ## Kowloon Bay Digital Twin · V2.0 launch
 
-[▶ Download the launch video (MP4, 01:54)](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-Kowloon-Bay.mp4) · Dr. Daniel · Synthetic Mandarin narration, Chinese and English subtitles.
+Dr. Daniel · 02:01 · Synthetic English narration and English captions.
 
-[![Kowloon Bay: 3D view, building search and sensor readings](docs/images/kowloon-bay.png)](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-Kowloon-Bay.mp4)
+https://github.com/user-attachments/assets/377e2781-6346-41e8-98aa-f87bcc4d09eb
 
 The video uses 941 road segments and 615 building footprints from [© OpenStreetMap contributors, ODbL](https://www.openstreetmap.org/copyright). Some heights are estimated. Traffic and sensors are simulated. The built-in city example is a separate conceptual model of Victoria Harbour.
 

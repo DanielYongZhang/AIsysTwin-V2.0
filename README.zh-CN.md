@@ -8,9 +8,9 @@
 
 ## V2.0 发布视频 · 香港九龙湾数字孪生
 
-[▶ 下载发布视频（MP4，01:54）](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-Kowloon-Bay.mp4) · Daniel 博士 · 中文合成旁白，中英文字幕。
+Daniel 博士 · 01:54 · 中文合成旁白，中英文字幕。
 
-[![九龙湾三维场景、建筑搜索与测点看板](docs/images/kowloon-bay.png)](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-Kowloon-Bay.mp4)
+https://github.com/user-attachments/assets/df5a98b7-b981-4aa0-9cd8-7e7250b7601d
 
 视频演示了 941 段道路、615 栋建筑，地图数据来自 [© OpenStreetMap contributors，ODbL](https://www.openstreetmap.org/copyright)。部分楼高为估算值，交通与测点均为模拟数据。软件内置的是维港概念示例，非视频中的九龙湾工程。
 

@@ -8,9 +8,9 @@
 
 ## V2.0 發佈影片 · 香港九龍灣數位孿生
 
-[▶ 下載發佈影片（MP4，01:54）](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-Kowloon-Bay.mp4) · Daniel 博士 · 中文合成旁白，中英文字幕。
+Daniel 博士 · 01:54 · 中文合成旁白，簡體中文及英文字幕。
 
-[![九龍灣三維場景、建築搜尋與測點儀表板](docs/images/kowloon-bay.png)](https://github.com/DanielYongZhang/AIsysTwin-V2.0/releases/download/v2.0/AIsysTwin-2.0-Kowloon-Bay.mp4)
+https://github.com/user-attachments/assets/df5a98b7-b981-4aa0-9cd8-7e7250b7601d
 
 影片展示 941 段道路和 615 棟建築，地圖資料來自 [© OpenStreetMap contributors，ODbL](https://www.openstreetmap.org/copyright)。部分樓高為估算值，交通與測點均為模擬資料。內建的維港概念範例與影片中的九龍灣專案不同。
 
